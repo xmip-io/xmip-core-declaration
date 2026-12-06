@@ -20,8 +20,9 @@
 //! Gathered: every transport, 86 of them, open problem 48's step 3. The
 //! vendor crates aws and azure come with the transports whose declarations
 //! take a setting from them. The contracts declare theirs too and are not
-//! listed: a surface is to find one by enumerating a path's modules, with
-//! no catalogue (ADR-0025, amendment 2026-12-05; open problem 217).
+//! listed: a surface is to find one by its library on the path, through
+//! the C ABI, never by a list (ADR-0025, amendment 2026-12-06; open problem
+//! 217).
 
 use xcore::settings::Settings;
 
