@@ -38,9 +38,10 @@ default and with its `declaration`, one `transport!(…)` line in
 [azure](https://github.com/xmip-io/xmip-core-transport-azure) come
 with the transports whose declarations take a setting from them, aws-s3's
 `access_key_id` and azure-event-hubs' `key_name` among them, and are not
-listed themselves. The 20 contracts have their `declaration` feature too;
-their list follows once open problem 217 settles how the runtime's
-catalogue carries a contract.
+listed themselves. The 20 contracts have their `declaration` feature too
+and are not listed: a surface is to find a contract by enumerating a
+path's modules, with no catalogue (ADR-0025, amendment 2026-12-05; open
+problem 217).
 
 `test/Declaration.Test.ps1` in the estate holds what this crate builds: each
 technology built with its declaration alone compiles nothing beyond its
